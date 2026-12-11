@@ -40,3 +40,5 @@ trending-repos --duration month --limit 20
 ```
 
 The output includes each repository's name, star count, primary language, description, and GitHub URL. Results are sorted by stars descending. GitHub Search defines this time filter by repository creation date, so it reflects newly created popular repositories rather than star gains on older repositories. Unauthenticated GitHub API rate limits apply.
+
+project https://roadmap.sh/projects/github-trending-cli
