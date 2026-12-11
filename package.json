@@ -1,0 +1,15 @@
+{
+  "name": "trending-repos-cli",
+  "version": "1.0.0",
+  "description": "Find popular GitHub repositories created in a recent time range.",
+  "type": "module",
+  "bin": {
+    "trending-repos": "./src/cli.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node ./src/cli.js"
+  }
+}
